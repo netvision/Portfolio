@@ -1,6 +1,6 @@
-# NetServe Website
+# NetVision Website
 
-Professional portfolio website for NetServe - Web Development & Digital Solutions
+Professional portfolio website for NetVision - Web Development & Digital Solutions
 
 ## 🚀 Quick Start
 
@@ -251,4 +251,4 @@ For questions or customization help, contact:
 
 ---
 
-**Built with ❤️ by NetServe**
+**Built with ❤️ by NetVision**
